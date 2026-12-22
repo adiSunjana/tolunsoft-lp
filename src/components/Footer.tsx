@@ -90,16 +90,6 @@ export function Footer() {
                   {CONTACT_INFO.email}
                 </a>
               </li>
-              <li>
-                <a
-                  href={CONTACT_INFO.websiteHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-400 transition-colors hover:text-white"
-                >
-                  {CONTACT_INFO.websiteDisplay}
-                </a>
-              </li>
             </ul>
           </div>
         </div>

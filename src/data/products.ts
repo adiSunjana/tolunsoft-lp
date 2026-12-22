@@ -39,7 +39,7 @@ export const CONTACT_INFO = {
   whatsappDisplay: "08122995054",
   whatsappHref: "https://wa.me/628122995054",
   address:
-    "Gondosari, RT 006 / RW 002, Kel./Desa Gondosari, Kec. Gebog, Kab. Kudus, Jawa Tengah 59333, Indonesia",
+    "Gondosari, RT 006 RW 002, Desa Gondosari, Kec. Gebog, Kab. Kudus, Jawa Tengah 59333, Indonesia",
   websiteDisplay: "tolunsoft.com",
   websiteHref: "https://tolunsoft.com",
 } as const;
